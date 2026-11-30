@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:3B82F6&height=220&section=header&text=Robert%20Karienye&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Go%20%C2%B7%20Rust%20%C2%B7%20Java%20%C2%B7%20Backend%20%26%20Systems&descSize=20&descAlignY=60" alt="Robert Karienye" />
+<img src="assets/banner.svg" alt="Robert Karienye" width="100%" />
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1200&color=06B6D4&center=true&vCenter=true&width=700&lines=Backend+and+systems+engineer;Go+%C2%B7+Rust+%C2%B7+Java;Fast%2C+reliable+software+that+businesses+run+on;Nairobi%2C+Kenya+%F0%9F%87%B0%F0%9F%87%AA" alt="Typing SVG" />
 
@@ -116,6 +116,6 @@ Go · Rust · Java · APIs · databases · shipping small and often
 
 ### *Show up. Commit. Improve. Repeat.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:3B82F6&height=120&section=footer" alt="" />
+<img src="assets/footer.svg" alt="" width="100%" height="40" />
 
 </div>
