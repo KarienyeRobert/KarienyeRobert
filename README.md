@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:3B82F6&height=220&section=header&text=Robert%20Karienye&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=TypeScript%20%C2%B7%20Systems%20%C2%B7%20Real%20Products&descSize=20&descAlignY=60" alt="Robert Karienye" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:3B82F6&height=220&section=header&text=Robert%20Karienye&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Go%20%C2%B7%20Rust%20%C2%B7%20Java%20%C2%B7%20Backend%20%26%20Systems&descSize=20&descAlignY=60" alt="Robert Karienye" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1200&color=06B6D4&center=true&vCenter=true&width=700&lines=I+turn+messy+business+problems+into+software;Point+of+sale+%C2%B7+Compliance+%C2%B7+APIs+%C2%B7+Mobile;Nairobi%2C+Kenya+%F0%9F%87%B0%F0%9F%87%AA+%E2%80%94+shipping+daily" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=1200&color=06B6D4&center=true&vCenter=true&width=700&lines=Backend+and+systems+engineer;Go+%C2%B7+Rust+%C2%B7+Java;Fast%2C+reliable+software+that+businesses+run+on;Nairobi%2C+Kenya+%F0%9F%87%B0%F0%9F%87%AA" alt="Typing SVG" />
 
 <br>
 
@@ -17,7 +17,7 @@
 
 ## ⚡ Who I am
 
-I'm a TypeScript developer who likes the unglamorous, high-stakes parts of software: the systems businesses actually run on every day. By day I build at [Advagroup](https://github.com/Advagroup). The rest of my time goes into experiments, learning, and getting better at architecture.
+I'm a backend and systems engineer who likes the unglamorous, high-stakes parts of software: the services businesses actually run on every day. By day I build at [Advagroup](https://github.com/Advagroup). The rest of my time goes into learning, experiments, and getting better at systems design.
 
 <table>
 <tr>
@@ -32,10 +32,10 @@ Building **point-of-sale and tax-compliance software** for businesses in Kenya, 
 <td width="50%" valign="top">
 
 ### 🧪 On the side
+- Go services and concurrency
+- Rust for performance-critical code
+- Java and distributed systems
 - AI-assisted tooling
-- AR/VR experiments
-- Sustainability tech
-- Pushing my system design further
 
 </td>
 </tr>
@@ -44,14 +44,14 @@ Building **point-of-sale and tax-compliance software** for businesses in Kenya, 
 
 ### 🧠 What I care about
 - Reliability under real-world conditions
-- Clean API design
+- Clean, well-documented APIs
 - Small, frequent, boring-to-deploy releases
 
 </td>
 <td width="50%" valign="top">
 
 ### 💬 Ask me about
-React · Next.js · Node.js · TypeScript · shipping small and often
+Go · Rust · Java · APIs · databases · shipping small and often
 
 </td>
 </tr>
@@ -63,25 +63,17 @@ React · Next.js · Node.js · TypeScript · shipping small and often
 
 <div align="center">
 
-**Languages & frameworks**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-404d59?style=for-the-badge&logo=express&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Data, tools & experiments**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
 </div>
 
@@ -91,29 +83,20 @@ React · Next.js · Node.js · TypeScript · shipping small and often
 
 <div align="center">
 
-[![portfolio-website-nextjs](https://github-readme-stats.vercel.app/api/pin/?username=KarienyeRobert&repo=portfolio-website-nextjs&theme=transparent&border_color=06B6D4&title_color=06B6D4&text_color=8b949e&icon_color=06B6D4)](https://github.com/KarienyeRobert/portfolio-website-nextjs)
-[![TodoList](https://github-readme-stats.vercel.app/api/pin/?username=KarienyeRobert&repo=TodoList&theme=transparent&border_color=06B6D4&title_color=06B6D4&text_color=8b949e&icon_color=06B6D4)](https://github.com/KarienyeRobert/TodoList)
-[![karienye](https://github-readme-stats.vercel.app/api/pin/?username=KarienyeRobert&repo=karienye&theme=transparent&border_color=06B6D4&title_color=06B6D4&text_color=8b949e&icon_color=06B6D4)](https://github.com/KarienyeRobert/karienye)
+[![RMI-example](https://github-readme-stats.vercel.app/api/pin/?username=KarienyeRobert&repo=RMI-example&theme=transparent&border_color=06B6D4&title_color=06B6D4&text_color=8b949e&icon_color=06B6D4)](https://github.com/KarienyeRobert/RMI-example)
 [![DSA](https://github-readme-stats.vercel.app/api/pin/?username=KarienyeRobert&repo=DSA&theme=transparent&border_color=06B6D4&title_color=06B6D4&text_color=8b949e&icon_color=06B6D4)](https://github.com/KarienyeRobert/DSA)
+[![bank-system](https://github-readme-stats.vercel.app/api/pin/?username=KarienyeRobert&repo=bank-system&theme=transparent&border_color=06B6D4&title_color=06B6D4&text_color=8b949e&icon_color=06B6D4)](https://github.com/KarienyeRobert/bank-system)
 
 </div>
 
 ---
 
-## 📊 By the numbers
+## 📊 Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=KarienyeRobert&show_icons=true&theme=transparent&border_color=06B6D4&title_color=06B6D4&icon_color=06B6D4&text_color=8b949e" width="49%" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarienyeRobert&layout=compact&theme=transparent&border_color=06B6D4&title_color=06B6D4&text_color=8b949e&langs_count=6" width="49%" alt="Top languages" />
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=KarienyeRobert&theme=transparent&border=06B6D4&ring=06B6D4&fire=FF6B6B&currStreakLabel=06B6D4&sideLabels=06B6D4&currStreakNum=8b949e&sideNums=8b949e&dates=8b949e" alt="Streak" />
-
-<br>
-
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=KarienyeRobert&theme=react-dark&bg_color=00000000&color=06B6D4&line=06B6D4&point=FFFFFF&area=true&hide_border=true)](https://github.com/KarienyeRobert)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=KarienyeRobert&theme=transparent&border=06B6D4&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=06B6D4&currStreakNum=8b949e&sideNums=8b949e&dates=8b949e&hide_border=false&short_numbers=true" height="150" alt="Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KarienyeRobert&theme=transparent" height="150" alt="Commits by language" />
 
 </div>
 
@@ -122,9 +105,9 @@ React · Next.js · Node.js · TypeScript · shipping small and often
 ## 🎯 2026 mission
 
 - [ ] 🚀 Ship more public projects
-- [ ] 🏛 Reach architect-level TypeScript
-- [ ] 🥽 Build serious AR/VR experiments
-- [ ] 🔍 Sharpen review and PR discipline
+- [ ] 🐹 Build and publish real Go services
+- [ ] 🦀 Write production-grade Rust
+- [ ] ☕ Go deep on Java and distributed systems
 - [ ] 🔥 Keep the streak alive
 
 ---
@@ -132,8 +115,6 @@ React · Next.js · Node.js · TypeScript · shipping small and often
 <div align="center">
 
 ### *Show up. Commit. Improve. Repeat.*
-
-**Streaks aren't magic. They're receipts.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:3B82F6&height=120&section=footer" alt="" />
 
